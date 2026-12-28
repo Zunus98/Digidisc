@@ -6,7 +6,6 @@
 
 <p align="center">
   <b>Your CD collection, the way it really looks.</b><br>
-  Free, with no ads and no limit on how many discs you add.
 </p>
 
 <p align="center">
